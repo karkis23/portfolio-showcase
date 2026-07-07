@@ -103,6 +103,17 @@ A microservice that quantifies market psychology in real-time for automated trad
 
 ---
 
+## 🏥 Neuro SAN Provider Enrollment Agent
+<a name="neuro-san-provider-enrollment-agent"></a>
+**Neuro SAN | Python | LangChain | Mistral AI | HOCON**
+
+An intelligent multi-agent network that automates insurance provider enrollment checks on secure payer portals with live fallbacks.
+- **Key Feature:** 3-agent cooperative network (Manager -> Scraper -> Extractor) using HOCON configuration.
+- **Integrations:** Custom Python `PortalBrowserTool` for high-fidelity portal simulation and live crawling fallback.
+- **Performance:** Low-latency secure login simulation and structured data parsing.
+
+---
+
 ### 📫 Contact & Collaboration
 - **LinkedIn:** [Karki Senthil Kumar](https://www.linkedin.com/in/karki-senthil-kumar-444230180/)
 - **Portfolio:** [karki.dev](https://my-portfolio-karki.vercel.app/)
